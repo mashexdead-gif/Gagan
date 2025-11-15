@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Gagan ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffd6e8;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .container {
+      margin-top: 60px;
+      max-width: 700px;
+      padding: 20px;
+      background: white;
+      border-radius: 25px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #ff4fa3;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.4rem;
+      color: #ff6bb5;
+      margin-top: 0;
+      line-height: 1.7;
+    }
+
+    .teddy {
+      width: 180px;
+      margin: 20px 0;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 1rem;
+      color: #ff4fa3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img class="teddy" src="https://i.imgur.com/2DhFz7X.png" alt="Teddy Bear" />
+
+    <h1>For Gagan ❤️</h1>
+    <p>
+      In every heartbeat, in every breath,<br>
+      My love for you grows sweetly, depth by depth.<br>
+      Gagan, you're the smile my soul adores,<br>
+      And I love you the most — forever, and more. 💗
+    </p>
+
+    <img class="teddy" src="https://i.imgur.com/7yUvePI.png" alt="Teddy Bear" />
+
+    <div class="footer">Made with love by Shubh 💞</div>
+  </div>
+
+</body>
+</html>
